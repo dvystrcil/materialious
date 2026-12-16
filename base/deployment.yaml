@@ -85,8 +85,8 @@ spec:
             # with an Off-mode VPA (vpa.yaml) to right-size from real usage,
             # same pattern as invidious/invidious-companion.
             requests:
-              cpu: 25m
-              memory: 250Mi
+              cpu: 11m
+              memory: 64Mi
             limits:
               memory: 320Mi
       volumes:
