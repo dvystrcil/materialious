@@ -22,7 +22,7 @@ See `base/configmap.yaml` for the full rationale on each setting.
 
 ## Structure
 
-- `base/` — namespace, Deployment, Service, VPA (recommendation-only, D-012)
+- `base/` — namespace, Deployment, Service, VPA (resizes in place inside bounds, homelab#2746)
 - `overlays/` — ArgoCD entry point
 
 Deployed via [`dvystrcil/argocd-projects`](https://github.com/dvystrcil/argocd-projects)'s `materialious` Application.
